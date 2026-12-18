@@ -1,0 +1,12 @@
+{
+  "name": "fnc",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "acorn": "*",
+    "acorn-walk": "*"
+  }
+}

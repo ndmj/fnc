@@ -1,0 +1,1 @@
+{"type":"SerializedFunction","version":"0.0.1","code":"a => { return a + b + c + Math.random() + TEST; }","impurities":["b","c"],"builtins":["Math","TEST"],"metadata":{"createdAt":"2026-11-04T14:06:43.327Z"}}
